@@ -21,8 +21,9 @@
     android:minHeight="?android:attr/listPreferredItemHeight"
     android:paddingTop="16dp"
     android:paddingBottom="16dp"
-    android:paddingEnd="?android:attr/listPreferredItemPaddingEnd"
-    android:background="?android:attr/selectableItemBackground"
+    android:paddingStart="8dp"
+    android:paddingEnd="28dp"
+    android:background="@drawable/search_item_card_background"
     android:clipToPadding="false">
 
     <include layout="@layout/search_icon_view"/>
@@ -39,6 +40,7 @@
             android:layout_height="wrap_content"
             android:singleLine="true"
             android:textAppearance="?android:attr/textAppearanceListItem"
+            android:textColor="@color/search_text_primary"
             android:ellipsize="marquee"/>
 
         <TextView
@@ -47,6 +49,7 @@
             android:layout_height="wrap_content"
             android:singleLine="true"
             android:textAppearance="?android:attr/textAppearanceListItemSecondary"
+            android:textColor="@color/search_text_secondary"
             android:ellipsize="marquee"/>
 
         <include layout="@layout/search_breadcrumb_view"/>

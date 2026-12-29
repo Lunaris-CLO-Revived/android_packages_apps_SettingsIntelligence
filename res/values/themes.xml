@@ -22,5 +22,13 @@
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:windowBackground">@color/search_background</item>
+        <item name="android:colorBackground">@color/search_background</item>
+        <item name="android:statusBarColor">@color/search_background</item>
+        <item name="android:navigationBarColor">@color/search_background</item>
+        <item name="android:textColorPrimary">@color/search_text_primary</item>
+        <item name="android:textColorSecondary">@color/search_text_secondary</item>
+        <item name="android:colorPrimary">@color/search_text_primary</item>
+        <item name="android:colorAccent">@color/search_text_primary</item>
     </style>
 </resources>

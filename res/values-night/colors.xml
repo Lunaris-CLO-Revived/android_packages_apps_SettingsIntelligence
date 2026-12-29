@@ -15,9 +15,13 @@
   limitations under the License.
   -->
 
-<resources
-    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
-
-    <color name="search_bar_background">@androidprv:color/materialColorSurfaceContainerHigh</color>
-
+<resources>
+    <!-- Command Dark palette (matches Settings) -->
+    <color name="search_background">#FF08090C</color>
+    <color name="search_bar_background">#FF111318</color>
+    <color name="search_card_background">#FF111318</color>
+    <color name="search_card_stroke">#14FFFFFF</color>
+    <color name="search_divider">#FF232732</color>
+    <color name="search_text_primary">#FFF3F4F7</color>
+    <color name="search_text_secondary">#FF939AAA</color>
 </resources>
